@@ -63,12 +63,9 @@ Next up we'll do some more data conversions:
 So epochTime() and parseShotTypeDistancePlayers() are functions which we can talk about later, but for now, it's separated code that deals with the specific logic for those fields. Just following good practice to keep code simpler. And, again, basically the logic here is "do a calculation," "assign it to a local variable," and then "add it back into the Dataframe." (Note: some of this code could be simpler, and condensed on lines, but this was easier and simpler to test and troubleshoot.)
 
 Next up, a little more data cleaning, and then packing it up:
-
- 
-   
+    
 `       
-`        df2 = df2[df2["distance"] < 40] # approx 2-3% of a dataset
-        
+        df2 = df2[df2["distance"] < 40] # approx 2-3% of a dataset
         # done with basic shot analysis
         # collect per-team datasets into one big dataset of all teams
         bigdf = bigdf.append(df2)`
