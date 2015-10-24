@@ -83,3 +83,7 @@ And those are the basic steps for reading in data with Pandas.
 --- 
 
 Now let's talk about some local logic that we separated out to our helper functions. 
+.... 
+
+(add more example code here....)
+
