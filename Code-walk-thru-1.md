@@ -47,8 +47,7 @@ As well, we're going to start cutting out data-- cutting on the Time2 field (bec
 Next up we'll do some more data conversions: 
 
         # bin epochs with epochTime
-`       
-        df2["epoch"] = [epochTime(s) for s in df2.Time2]
+`       df2["epoch"] = [epochTime(s) for s in df2.Time2]
     
         shotTypeDists = [parseShotTypeDistancePlayer(s) for s in df2.Description]
         fgatypes = [s[0] for s in shotTypeDists]
