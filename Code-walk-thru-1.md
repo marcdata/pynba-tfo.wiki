@@ -67,7 +67,7 @@ Next up, a little more data cleaning, and then packing it up:
  
    
 `       
-        df2 = df2[df2["distance"] < 40] # approx 2-3% of a dataset
+`        df2 = df2[df2["distance"] < 40] # approx 2-3% of a dataset
         
         # done with basic shot analysis
         # collect per-team datasets into one big dataset of all teams
