@@ -32,7 +32,6 @@ Next, we’ll give some flavor of how to go about fixing your data, some cleanin
 
 `
         converted_times = [getSec(temp) for temp in df.Time]
-       
         df['Time2'] = converted_times
         df2 = df[df["Time2"] < 180]
         df2 = df2[df2["Qtr"] != "4th" ]
