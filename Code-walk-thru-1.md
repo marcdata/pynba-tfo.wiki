@@ -46,8 +46,8 @@ As well, we're going to start cutting out data-- cutting on the Time2 field (bec
 
 Next up we'll do some more data conversions: 
 
-`       
         # bin epochs with epochTime
+`       
         df2["epoch"] = [epochTime(s) for s in df2.Time2]
     
         shotTypeDists = [parseShotTypeDistancePlayer(s) for s in df2.Description]
@@ -65,16 +65,14 @@ So epochTime() and parseShotTypeDistancePlayers() are functions which we can tal
 
 Next up, a little more data cleaning, and then packing it up:
 
-
-        # filter out full court heaves       
-`       
-        df2 = df2[df2["distance"] < 40] # approx 2-3% of a dataset
+ 
+`       df2 = df2[df2["distance"] < 40] # approx 2-3% of a dataset
         
         # done with basic shot analysis
         
         # collect per-team datasets into one big dataset of all teams
         bigdf = bigdf.append(df2)
-        `
+`
 
 So again here, we filtered out shots with distance over 40 feet. 
 
@@ -85,4 +83,3 @@ And those are the basic steps for reading in data with Pandas.
 --- 
 
 Now let's talk about some local logic that we separated out to our helper functions. 
-
