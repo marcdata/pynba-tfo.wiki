@@ -33,11 +33,13 @@ Next, we’ll give some flavor of how to go about fixing your data, some cleanin
 `
         converted_times = [getSec(temp) for temp in df.Time]
         df['Time2'] = converted_times
+        
+        #df["Time2"].hist(bins=100)
+        
         df2 = df[df["Time2"] < 180]
         df2 = df2[df2["Qtr"] != "4th" ]
         df2 = df2[df2["Qtr"] != "OT" ]
-        df2 = df2[df2["Qtr"] != "2OT"]
-
+        df2 = df2[df2["Qtr"] != "2OT"] 
 `
 So far, we've done two things, convert time from a string format like "02:25" (which is how it comes thru in the csv) and convert it into a regular int to make future analysis easier. 
 
