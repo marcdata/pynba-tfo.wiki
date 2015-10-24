@@ -3,7 +3,7 @@ So here's an example of how to read in data with Python and Pandas, and why it's
 
 In this series, I’m going to describe how this NBA Two-for-One analysis project works. 
 
-Also, it should serve as a simple “how to do analysis in Python and Pandas” example, with real data, and real issues. (no simple “import iris” data sets for you). [[MORE]]
+Also, it should serve as a simple “how to do analysis in Python and Pandas” example, with real data, and real issues. (no simple “import iris” data sets for you).
 
 1 - Importing the data. 
 
@@ -25,7 +25,7 @@ So, we have a filepath defined in filepath, and voila
         df = read_csv(filepath)
     `
 
-And it’s done. We have a dataframe in df. 
+And it’s done. We have a dataframe in df. (here, we're assuming that filepath etc is already defined, tn is the current team_name in the loop, and teamnames is a list of names which help define the path to the cvs file.)
 
 Next, we’ll give some flavor of how to go about fixing your data, some cleaning, and converting fields around. 
 
