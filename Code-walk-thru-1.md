@@ -5,7 +5,7 @@ In this series, I’m going to describe how this NBA Two-for-One analysis projec
 
 Also, it should serve as a simple “how to do analysis in Python and Pandas” example, with real data, and real issues. (no simple “import iris” data sets for you).
 
-1 - Importing the data. 
+## 1 - Importing the data. 
 
 Our data came, conveniently, in a series of csv files. (csv files were generated using a different tool to query data from a site (basketball-reference.com). This is a very common way to get data, a simple, vanilla format. 
 
