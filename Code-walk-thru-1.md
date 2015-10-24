@@ -15,7 +15,8 @@ One of the reasons Pandas is great is because it comes with handy built-in funct
 
 So, we have a filepath defined in filepath, and voila
 
-`    # Collect our final here in this bigdf dataframe.
+`    
+    # Collect our final here in this bigdf dataframe.
     bigdf = pd.DataFrame()
     
     for tn in teamnames:
@@ -44,7 +45,8 @@ As well, we're going to start cutting out data-- cutting on the Time2 field (bec
 
 Next up we'll do some more data conversions: 
 
-`        # bin epochs with epochTime
+`       
+        # bin epochs with epochTime
         df2["epoch"] = [epochTime(s) for s in df2.Time2]
     
         shotTypeDists = [parseShotTypeDistancePlayer(s) for s in df2.Description]
@@ -62,7 +64,8 @@ So epochTime() and parseShotTypeDistancePlayers() are functions which we can tal
 
 Next up, a little more data cleaning, and then packing it up:
 
-`        # filter out full court heaves       
+`        
+        # filter out full court heaves       
         df2 = df2[df2["distance"] < 40] # approx 2-3% of a dataset
         
         # done with basic shot analysis
