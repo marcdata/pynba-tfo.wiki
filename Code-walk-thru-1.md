@@ -1,4 +1,4 @@
-### ## This project explained
+## This project explained
 So here's an example of how to read in data with Python and Pandas, and why it's so useful. 
 
 In this series, I’m going to describe how this NBA Two-for-One analysis project works. 
