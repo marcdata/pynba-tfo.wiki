@@ -64,13 +64,15 @@ So epochTime() and parseShotTypeDistancePlayers() are functions which we can tal
 
 Next up, a little more data cleaning, and then packing it up:
     
-`
-        df2 = df2[df2["distance"] < 40] # approx 2-3% of a dataset
-        # done with basic shot analysis
-        # collect per-team datasets into one big dataset of all teams
-        bigdf = bigdf.append(df2)
-`
-
+`        # filter out full court heaves`
+        
+        `df2 = df2[df2["distance"] < 40] # approx 2-3% of a dataset`
+        
+        `# done with basic shot analysis`
+        
+        `# collect per-team datasets into one big dataset of all teams`
+        
+        `bigdf = bigdf.append(df2)`
 
 So again here, we filtered out shots with distance over 40 feet. 
 
