@@ -31,7 +31,8 @@ And it’s done. We have a dataframe in df. (here, we're assuming that filepath 
 Next, we’ll give some flavor of how to go about fixing your data, some cleaning, and converting fields around. 
 
       
-`       converted_times = [getSec(temp) for temp in df.Time]
+`       
+        converted_times = [getSec(temp) for temp in df.Time]
         df['Time2'] = converted_times
 
         df2 = df[df["Time2"] < 180]
