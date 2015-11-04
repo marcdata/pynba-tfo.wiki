@@ -2,6 +2,8 @@ So in the first part, we just went over some basics about loading/reading data. 
 
 Let's start with this one: 
 
+
+
 `def parseMake(s):`
     `""" Parses out shot description information from the descriptive text in dataset.`
     `Identifies Made Shots and Missed Shots."""`
