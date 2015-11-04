@@ -10,5 +10,4 @@ Let's start with this one:
     result = -1
     if isMake > 0: result = 1
     if isMiss > 0: result = 0
-    return result
-`
+    return result`
