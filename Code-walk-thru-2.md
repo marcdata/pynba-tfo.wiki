@@ -5,7 +5,7 @@ Let's start with this one:
 
 
 `def parseMake(s):
-    isMake = s.find("makes")
+isMake = s.find("makes")
     isMiss = s.find("misses")
     result = -1
     if isMake > 0: result = 1
