@@ -5,8 +5,6 @@ Let's start with this one:
 
 
 `def parseMake(s):`
-    `""" Parses out shot description information from the descriptive text in dataset.`
-    `Identifies Made Shots and Missed Shots."""`
     `isMake = s.find("makes")`
     `isMiss = s.find("misses")`
     `result = -1`
