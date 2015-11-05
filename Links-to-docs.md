@@ -1,6 +1,6 @@
 Here's some links to the final versions of report and documentation, in handy url's. 
 
-FYI, on the target pages, right click "Raw" and then click "Save As" to download a native pdf file. (Otherwise you only see a file rendered within GitHub.)
+FYI, on the target pages, right click "Raw" near upper right, and then click "Save As" to download a native pdf file. (Otherwise you only see a file rendered within GitHub.)
 
 Final report: <https://github.com/marcdata/pynba-tfo/blob/master/Writeup_v2.9.pdf>
 
